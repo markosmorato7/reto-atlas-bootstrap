@@ -1,0 +1,9 @@
+// Mixin con el aspecto común de los tres avisos
+@mixin aviso($fondo, $texto, $ancho) {
+  background-color: $fondo;
+  color: $texto;
+  max-width: $ancho;
+  padding: $relleno-vertical $relleno-horizontal;
+  margin-bottom: $margen-inferior;
+  border-radius: $radio;
+}

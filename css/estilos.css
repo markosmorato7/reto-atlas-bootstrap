@@ -1,0 +1,58 @@
+#etiqueta {
+  box-sizing: border-box;
+  width: 240px;
+  height: 120px;
+  padding: 12px;
+  border: 6px solid #1D4E89;
+  margin: 20px;
+  text-align: center;
+  line-height: 84px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* 9. Tarjetas de las clases */
+.tarjeta {
+  background-color: #6c757d;
+  color: white;
+  padding: 16px;
+  text-align: center;
+  border-radius: 6px;
+  transition: transform 0.4s, background-color 0.4s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-8px) scale(1.1);
+  background-color: #1D4E89;
+}
+
+/* 10. Sello que respira: 10 s por ciclo (10,00 EUR la sesión) */
+#sello {
+  width: 200px;
+  margin: 24px auto;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  background-color: #F28C28;
+  color: #1E2420;
+  border-radius: 6px;
+  animation-name: respirar;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes respirar {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.6;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

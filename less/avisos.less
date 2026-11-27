@@ -1,0 +1,14 @@
+@import "config";
+@import "mixins";
+
+#tablon {
+  .aviso-info {
+    .aviso(@color-sede, @texto-claro, @ancho-base);
+  }
+  .aviso-oferta {
+    .aviso(@color-oferta, @texto-oscuro, @ancho-base);
+  }
+  .aviso-urgente {
+    .aviso(@color-urgente, @texto-claro, @ancho-base * 2);
+  }
+}

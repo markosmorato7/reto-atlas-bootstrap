@@ -1,0 +1,14 @@
+@import "config";
+@import "mixins";
+
+#tablon {
+  .aviso-info {
+    @include aviso($color-sede, $texto-claro, $ancho-base);
+  }
+  .aviso-oferta {
+    @include aviso($color-oferta, $texto-oscuro, $ancho-base);
+  }
+  .aviso-urgente {
+    @include aviso($color-urgente, $texto-claro, $ancho-base * 2);
+  }
+}
